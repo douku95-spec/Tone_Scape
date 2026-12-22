@@ -1,0 +1,25 @@
+Sounds used in Tone Scope
+
+piano/*.mp3
+  Salamander Grand Piano by Alexander Holm.
+  Licence: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+  Source: https://github.com/sfzinstruments/SalamanderGrandPiano (files fetched from
+  https://tonejs.github.io/audio/salamander/)
+  Changes: one note every three semitones from C2 to C6, cut to the first 3.2 seconds.
+
+voice/lip-trill.mp3   PLACEHOLDER
+  From VocalSet: A Singing Voice Dataset, by Julia Wilkins, Prem Seetharaman,
+  Alison Wahl and Bryan Pardo. Licence: Creative Commons Attribution 4.0,
+  https://creativecommons.org/licenses/by/4.0/
+  Source: https://zenodo.org/records/1193957
+  File: female7/scales/lip_trill/f7_scales_lip_trill_o.wav
+  Changes: silence trimmed, loudness adjusted, saved as MP3.
+
+voice/siren.mp3   PLACEHOLDER
+  From VocalSet (as above, CC BY 4.0).
+  File: female2/long_tones/straight/f2_long_straight_u.wav
+  Changes: one sustained "oo" was digitally re-pitched (TD-PSOLA) into a slide from
+  G3 up to A4 and back. It is a real voice, but the slide was not sung.
+
+To replace a placeholder, save your own recording under the same name, then set
+its length in CLIP_SECONDS in src/warmups/exercises.ts.
